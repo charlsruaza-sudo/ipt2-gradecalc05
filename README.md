@@ -8,7 +8,7 @@ It computes a final grade (30% prelim, 30% midterm, 40% finals) and a PASSED/FAI
 
 ## Team
 
-Team description: GradeCalc team — Charls Ruaza and Jessa Ceniza.
+Team description: Team description: Built by Charls and Jessa for IT 316.
 
 | Role      | Name             | GitHub username        |
 |-----------|------------------|------------------------|
