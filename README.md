@@ -11,7 +11,7 @@ It computes a final grade (30% prelim, 30% midterm, 40% finals) and a PASSED/FAI
 Team description: (Team description:Team GradeCalc builds reliable Python grading tools for IT 316.)
 
 | Role      | Name                   | GitHub username              |
-|-----------|------|-----------------|
+|-----------|-------------------------|-----------------------------|
 | Partner A | Jonathan Cabadonga     | jonathancabadonga2408-cyber  |
 | Partner B | Xelia Tanya Elidia     | xeliatanyaelidia-create      |
 
